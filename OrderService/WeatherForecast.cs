@@ -1,4 +1,4 @@
-namespace Vehicle_Fulfilment_System
+namespace OrderService
 {
     public class WeatherForecast
     {
