@@ -1,6 +1,11 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="ConsumerLab/ConsumerLab.csproj" Id="636cdab2-8b18-4b78-9471-17951ff05409" />
   <Project Path="DeliveryService/DeliveryService.csproj" />
   <Project Path="InvoiceService/InvoiceService.csproj" />
   <Project Path="OrderService/OrderService.csproj" />
   <Project Path="PaymentService/PaymentService.csproj" />
+  <Project Path="ProducerLab/ProducerLab.csproj" Id="88c61f2d-6ec7-4156-bb0c-f08f1a3a1fc4" />
 </Solution>
