@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="Vehicle_Fulfilment_System/Vehicle_Fulfilment_System.csproj" />
+  <Project Path="DeliveryService/DeliveryService.csproj" />
+  <Project Path="InvoiceService/InvoiceService.csproj" />
+  <Project Path="OrderService/OrderService.csproj" />
+  <Project Path="PaymentService/PaymentService.csproj" />
 </Solution>
