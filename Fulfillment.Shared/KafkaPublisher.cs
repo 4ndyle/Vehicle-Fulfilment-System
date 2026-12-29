@@ -19,7 +19,7 @@ public sealed class KafkaPublisher : IDisposable
             }).Build();
     }
 
-    public async Task PublishAsyncc(FulfillmentEvent evt, CancellationToken ct) {
+    public async Task PublishAsync(FulfillmentEvent evt, CancellationToken ct) {
         var result = await _producer.ProduceAsync(
             Events.Topic(evt.Type),
             new Message<string, string>
