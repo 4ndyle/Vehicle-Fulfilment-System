@@ -14,7 +14,7 @@ var result = await producer.ProduceAsync(
     new Message<string, string>
     {
         Key = "order-1001",
-        Value = "Hello Kafka from C#"
+        Value = "Hello Kafka from C#" 
     });
 
 Console.WriteLine($"Delivered to {result.TopicPartitionOffset}");
