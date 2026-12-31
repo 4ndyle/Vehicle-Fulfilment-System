@@ -18,12 +18,23 @@ public class OrderManagementController : ControllerBase
     [HttpPost("")]
     public async Task<IActionResult> CreateOrder(OrderRequestDTO orderRequest, CancellationToken ct)
     {   
-        var result = await _orderManagementService.CreateOrder(
-            orderRequest.model,
-            orderRequest.amount,
-            ct);
+        try
+        {
+            var result = await _orderManagementService.CreateOrder(
+                orderRequest.model,
+                orderRequest.amount,
+                ct);
+
+            return Accepted(result);
+        }
+        catch (Confluent.Kafka.KafkaException e)
+        {
+            return Problem(
+                title: "Order submission failed",
+                detail: "Kafka publishing failed or is uncertain",
+                statusCode: StatusCodes.Status503ServiceUnavailable);
+        }   
         
-        return Accepted(result);
     }
 
 }
