@@ -15,6 +15,7 @@ public sealed class KafkaPublisher : IDisposable
                 BootstrapServers = bootstrapServers,
                 Acks = Acks.All,
                 EnableIdempotence = true,
+                BrokerAddressFamily = BrokerAddressFamily.V4,
                 MessageTimeoutMs = 10000
             }).Build();
     }
